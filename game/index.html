@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — Ashes of the Hollow King</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">◆</span> EMBERFALL</div>
+    <div id="runstats" class="hidden">
+      <span class="stat" id="stat-hp" title="Health"></span>
+      <span class="stat" id="stat-gold" title="Gold"></span>
+      <span class="stat" id="stat-floor" title="Floor"></span>
+      <span class="stat" id="stat-deck" title="View deck (D)"></span>
+      <span id="stat-relics"></span>
+    </div>
+    <div class="topbtns">
+      <button id="btn-help" class="ghost" title="How to play (H)">? Help</button>
+      <button id="btn-restart" class="ghost hidden" title="Abandon run and restart">↻ Restart</button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <div id="overlay" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
